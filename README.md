@@ -35,7 +35,7 @@ print(matcher.resolve("GAZPROM"))
 print(matcher.resolve("газпром"))
 ```
 
-The constructor loads a bundled default datasource automatically, so the base UX is just `CompanyMatcher()`.
+Конструктор автоматически загружает встроенный источник данных по умолчанию, поэтому базовый пользовательский интерфейс просто `CompanyMatcher()`.
 
 Если нужны названия, которых нет в встроенном sample-датасете, передайте свой `dict` или JSON-файл в `CompanyMatcher(datasource=...)`.
 
